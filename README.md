@@ -119,11 +119,24 @@ con contenido.
 - Digital Transformation
 - Collaborative Software Development
 
+
+## 📫 Connect with me
+
+Estoy abierto a oportunidades profesionales, colaboración
+en proyectos y nuevas conexiones dentro del sector tecnológico.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gerardo-david-fernandez-martinez-944047373)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](gerardodavidf@icloud.com)
+
 ---
 
 <p align="center">
 Building technology that solves real-world problems.
 </p>
+
+
+
+
 
 
 
