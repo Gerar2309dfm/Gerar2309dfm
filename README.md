@@ -1,194 +1,130 @@
-👋 Hola, soy Gerardo Fernández
-Full Stack Developer Junior
 
-Desarrollador Full Stack Junior con formación en desarrollo web moderno y más de 15 años de experiencia previa en infraestructura tecnológica, redes, automatización y sistemas de seguridad electrónica.
+<h1 align="center">Gerardo Fernández</h1>
 
-Actualmente desarrollo aplicaciones web utilizando JavaScript, React, Node.js, Express y MongoDB, creando soluciones enfocadas en la experiencia del usuario, APIs REST y despliegue en producción.
+<h3 align="center">
+Full Stack Developer | Electronic Security & IT Infrastructure
+</h3>
 
-Mi transición hacia el desarrollo de software surgió al trabajar durante años implementando soluciones tecnológicas para clientes, donde descubrí mi interés por la programación y la creación de aplicaciones que resuelven problemas reales.
+<p align="center">
+Connecting physical technology with digital solutions.
+</p>
 
-Soy egresado del Bootcamp de Desarrollo Web Full Stack de TripleTen, donde desarrollé proyectos frontend y backend aplicando arquitectura cliente-servidor, autenticación segura, bases de datos y despliegue de aplicaciones en producción.
+---
 
-🎯 Objetivo Profesional
+## 👨‍💻 About me
 
-Busco mi primera oportunidad como Desarrollador Full Stack Junior o Frontend Developer Junior, donde pueda aportar mi experiencia técnica, capacidad de aprendizaje, resolución de problemas y conocimientos en desarrollo web moderno.
+Soy desarrollador Full Stack con experiencia profesional
+en seguridad electrónica, infraestructura tecnológica,
+redes y conectividad.
 
-🛠️ Tecnologías
-Frontend
-HTML5
-CSS3
-JavaScript ES6+
-React
-React Router
-Responsive Design
-Metodología BEM
+Combino mi experiencia en sistemas físicos con el desarrollo
+de software para crear soluciones digitales funcionales,
+escalables y orientadas a necesidades reales de negocio.
 
-Backend
+Me interesa la integración de software, hardware, IoT,
+automatización y nuevas tecnologías.
 
-Node.js
-Express.js
-MongoDB
-Mongoose
-JWT Authentication
-REST APIs
-Herramientas
-Git
-GitHub
-Vite
-Webpack
-Linux
-Nginx
-PM2
-VS Code
+## 🛠️ Tech Stack
 
-📂 Proyectos Destacados
+### Frontend
 
-📰 News Explorer
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-Plataforma Full Stack que permite a los usuarios buscar noticias en tiempo real, guardar artículos favoritos y administrarlos desde una cuenta personal mediante autenticación segura.
+### Backend & Databases
 
-Tecnologías
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-React • Node.js • Express • MongoDB • JWT • Vite
+### Infrastructure & Tools
 
-Funcionalidades
-Registro e inicio de sesión
-Autenticación mediante JWT
-Rutas protegidas
-Persistencia de sesión
-Consumo de API externa de noticias
-Guardado y eliminación de artículos
-API REST propia
-Despliegue en producción con HTTPS
-Demo
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-Frontend:
-https://news-explorer.duckdns.org
+## 🚀 Featured Projects
 
-Backend:
-https://news-explorer-api.duckdns.org
+### Intercom — Electronic Security
 
-### Repositorios
-Frontend:
-https://github.com/Gerar2309dfm/news-explorer-frontend
+Solución web desarrollada para un negocio de seguridad
+electrónica, con presentación de servicios, formulario
+de cotizaciones e integración frontend y backend.
 
-Backend:
-https://github.com/Gerar2309dfm/news-explorer-backend
+**Industry:** Security & Business Solutions
 
-Lo que aprendí
+### EIRA — HealthTech
 
-Este proyecto me permitió integrar frontend y backend, trabajar con autenticación segura, consumo de APIs externas y despliegue completo de una aplicación Full Stack.
+Prototipo Full Stack desarrollado durante el hackathon
+Nerdearla, orientado a la entrega segura de resultados
+médicos mediante autenticación, gestión de expedientes,
+control de roles y notificaciones.
 
-<img width="2135" height="1302" alt="image" src="https://github.com/user-attachments/assets/da0ffa76-f263-402d-a221-826c5abb57e0" />
-<img width="2118" height="1300" alt="image" src="https://github.com/user-attachments/assets/05767c9d-415d-4be8-8be2-777242022ecd" />
+**Industry:** HealthTech
 
+[Repository](https://github.com/Gerar2309dfm/Eira_proyecto_fullstack)
 
-🚀 Full Stack Cards Platform
+### BuzzQR — Fintech
 
-Aplicación Full Stack para la gestión de perfiles y colecciones de tarjetas visuales, permitiendo interacción mediante likes, edición de perfil y administración de contenido.
+Proyecto colaborativo orientado a facilitar los cobros
+digitales mediante códigos QR para pequeños comercios.
 
-Tecnologías
+Desarrollado con TypeScript, React, Fastify y una
+arquitectura monorepo.
 
-React • Node.js • Express • MongoDB • JWT
+**Status:** In development
 
-Funcionalidades
-Registro de usuarios
-Inicio de sesión seguro
-Edición de perfil
-Actualización de avatar
-Gestión de tarjetas
-Likes
-Eliminación de contenido propio
-API REST
-Lo que aprendí
+### News Explorer
 
-Fortalecí mis conocimientos en React, manejo de estado, operaciones CRUD y diseño de APIs REST utilizando MongoDB.
+Aplicación Full Stack para buscar, consultar y guardar
+noticias mediante la integración de una API externa.
 
-#URLs del proyecto Frontend
+[Frontend](https://github.com/Gerar2309dfm/news-explorer-frontend) |
+[Backend](https://github.com/Gerar2309dfm/news-explorer-backend)
 
-https://miappgerardo.duckdns.org
+### Around
 
-Backend API
+Aplicación Full Stack con autenticación de usuarios,
+gestión de perfiles, publicaciones e interacción
+con contenido.
 
-https://miappgerardo-api.duckdns.org
+[Repository](https://github.com/Gerar2309dfm/web_project_api_full)
 
-Repositorio 
+## 🔐 Electronic Security & Infrastructure
 
-https://github.com/Gerar2309dfm/web_project_api_full
+- CCTV and IP surveillance systems
+- Access control
+- Intrusion detection systems
+- Networking and wireless connectivity
+- Technology integration
+- Technical troubleshooting
 
-🌎 Around The U.S.
+## 📚 Currently exploring
 
-Galería interactiva responsiva que permite crear, visualizar y administrar tarjetas mediante una interfaz moderna basada en componentes reutilizables.
+- Software architecture
+- Internet of Things (IoT)
+- Automation
+- Cloud infrastructure
+- Technology project management
 
-Tecnologías
+## 🤝 Professional interests
 
-HTML • CSS • JavaScript • Webpack
+- Full Stack Development
+- Electronic Security & IoT
+- Technology Integration
+- Digital Transformation
+- Collaborative Software Development
 
-Funcionalidades
-Edición de perfil
-Gestión de tarjetas
-Validación de formularios
-Popups interactivos
-Arquitectura modular
-Diseño responsive
-Lo que aprendí
+---
 
-Aprendí programación orientada a objetos en JavaScript, modularización del código y buenas prácticas de desarrollo frontend.
+<p align="center">
+Building technology that solves real-world problems.
+</p>
 
-<img width="2113" height="1304" alt="image" src="https://github.com/user-attachments/assets/3e4c0c3c-07d6-45f5-ae53-c98e26c3ae13" />
-<img width="2128" height="1180" alt="image" src="https://github.com/user-attachments/assets/769f48da-ea0c-47b0-9d99-4a7937123efe" />
-
-💰 Expense Tracker App
-
-Aplicación web enfocada en la gestión visual de gastos y manipulación dinámica del DOM.
-
-Tecnologías
-
-HTML • CSS • JavaScript
-
-Funcionalidades
-Registro visual de gastos
-Diseño responsive
-Manipulación dinámica del DOM
-Interactividad mediante eventos
-
-Lo que aprendí
-Desarrollé una mejor comprensión de JavaScript, eventos y organización de interfaces de usuario.
-
-https://gerar2309dfm.github.io/web_project_expenses_es/
-
-📈 Actualmente aprendiendo
-SQL
-React Avanzado
-Arquitectura Full Stack
-Seguridad y autenticación
-Buenas prácticas de backend
-Desarrollo de proyectos propios orientados a problemas reales
-🎖️ Experiencia Técnica Adicional
-
-Además del desarrollo web, cuento con experiencia en:
-
-Infraestructura tecnológica
-Redes inalámbricas y cableadas
-Automatización y domótica
-Sistemas CCTV
-Control de acceso
-Soporte técnico
-Troubleshooting
-Atención a clientes
-Implementación de soluciones tecnológicas
-
-
-📫 Contacto
-
-💼 LinkedIn:
-linkedin.com/in/gerardo-david-fernandez-martinez-944047373
-
-📧 Email:
-gerardodavidf@icloud.com
-
-💻 GitHub:
-github.com/Gerar2309dfm
 
 
 
